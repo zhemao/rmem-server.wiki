@@ -5,8 +5,10 @@ While it would be overly ambitious to try and solve this entire goal, we propose
 
 #Client
 [[(main page)|Client]]
+
 The client-side of RVM provides the user-facing API and ships changes to the server.
 
 #Server
-(main page)
+[[(main page)|Server]]
+
 The server will be responsible for receiving changes from the client. It is essentially a block-store that provides transactions over sets of blocks.
