@@ -12,3 +12,12 @@ The client-side of RVM provides the user-facing API and ships changes to the ser
 [[(main page)|Server]]
 
 The server will be responsible for receiving changes from the client. It is essentially a block-store that provides transactions over sets of blocks.
+
+#Random Ideas
+This section has random "quick write this down before I forget" ideas. These probably aren't fully fleshed out but are worth thinking about a little more.
+
+* Notes/Ideas from Mojim
+** Cache flush on intel can take 450us, this is comparable to sending stuff out RDMA. Mojim over RDMA (vs to NVM) is actually a little faster.
+** Mojim offers a mode where the remote node stores a redo log in memory but stores the "real" data on disk. This kind of works because we are a "write-mostly" data store. We could have the server provide only a temp space for a log and then in the background copy stuff out to disk. Recovery is likely to read everything eventually so we can start prefetching as soon as recovery starts (may offset disk/flash latency).
+** Instead of having all shadow copies of data, we can have a circular buffer on the remote node to receive write requests. If the buffer fills up, the client blocks until it can send more (we size the buffer so this is unlikely). The server then does whatever it wants with the blocks. Recovery can't use cached raddrs, instead it always goes by tags, or it just reads from the buffer, or the server sends stuff as messages.
+** It's starting to look like our real contribution here is the ability to store pointers and not mess with mmap and files. Mojim still requires manual ser/des and requires that you keep track of what is and isn't stored. 
