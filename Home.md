@@ -3,6 +3,8 @@ As the number of nodes in distributed systems increases, failures become the rul
 
 While it would be overly ambitious to try and solve this entire goal, we propose a tool that could simplify such a solution. The FireBox warehouse-scale computer (an ASPIRE lab project) will have a central pool of universally accessible DRAM and non-volatile memory. We propose using this memory to implement a form of lightweight recoverable virtual memory (originally proposed by Satyanarayanan et. al.\[1\]). This would enable atomic and durable transactions over in-memory structures without explicit serialization/deserialization. Currently there is no FireBox hardware to experiment with, but we do have an infiniband based cluster (Firebox-0), so we propose the use of RDMA over infiniband instead.
 
+[[Evaluation]]
+
 #Client
 [[(main page)|Client]]
 
