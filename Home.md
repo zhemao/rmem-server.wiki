@@ -5,6 +5,20 @@ While it would be overly ambitious to try and solve this entire goal, we propose
 
 [[Evaluation]]
 
+# TODO
+* Howie
+  * make microbenchmarks
+  * make dgemv stable
+  * Make block table bigger
+* Nathan
+  * Fix bugs in rvm_better_malloc and merge
+  * Manual serialization
+  * Everything but evaluation for poster
+* Joao
+  * Merge rmem overhaul
+  * RAMCloud backend
+  * HW3 port
+
 #Client
 [[(main page)|Client]]
 
