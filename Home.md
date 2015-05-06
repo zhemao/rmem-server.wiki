@@ -11,9 +11,11 @@ While it would be overly ambitious to try and solve this entire goal, we propose
   * make dgemv stable
   * Make block table bigger
 * Nathan
-  * Fix bugs in rvm_better_malloc and merge
+  * Fix bugs in rvm_better_malloc and merge (DONE)
   * Manual serialization
-  * Everything but evaluation for poster
+    * dgemv (DONE)
+    * genome
+  * Everything but evaluation for poster (DONE)
 * Joao
   * Merge rmem overhaul
   * RAMCloud backend
