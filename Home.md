@@ -8,18 +8,16 @@ While it would be overly ambitious to try and solve this entire goal, we propose
 # TODO
 * Howie
   * make microbenchmarks
-  * make dgemv stable
+    * RAMCloud backend and RVM
+    * BLCR if you get to it
   * Make block table bigger
+  * make dgemv stable
 * Nathan
-  * Fix bugs in rvm_better_malloc and merge (DONE)
-  * Manual serialization
-    * dgemv (DONE)
-    * genome
-  * Everything but evaluation for poster (DONE)
+  * HW3 port - RVM
+  * Run Macrobenchmarks
 * Joao
-  * Merge rmem overhaul
   * RAMCloud backend
-  * HW3 port
+  * HW3 port - RAMCloud
 
 #Client
 [[(main page)|Client]]
